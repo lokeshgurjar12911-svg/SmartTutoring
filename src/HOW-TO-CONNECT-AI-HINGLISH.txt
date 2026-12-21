@@ -1,0 +1,27 @@
+SMARTTUTORING: REAL AI ASSISTANT SETUP (Windows / VS Code)
+
+IMPORTANT: Is setup mein 2 terminals chalenge: ek React/Vite ke liye, doosra Flask backend ke liye. API key ko React/src mein KABHI mat paste karna.
+
+1) ZIP extract karo. Is ZIP ke SmartTutoring-Frontend-Update/smart-tutoring/src/ folder se main.jsx aur styles.css apne existing project ke smart-tutoring/src/ mein copy karke replace karo.
+2) ZIP ke backend folder ko apne project root ke andar copy karo. Final structure: smart-tutoring/backend/app.py and smart-tutoring/backend/requirements.txt
+3) OpenAI API key chahiye. OpenAI API platform se apni API key banao; API usage ke liye billing/credits alag se required ho sakte hain. Key private rakho, kisi ko share mat karo.
+4) VS Code mein Terminal > New Terminal. Project root (jahan package.json hai) mein jao, phir: cd backend
+5) Virtual environment banao aur activate karo:
+   py -m venv .venv
+   .venv\Scripts\Activate.ps1
+   Agar activation policy error aaye, sirf current terminal ke liye ye command use karo: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+   Phir activation command dobara chalao.
+6) Dependencies install karo: pip install -r requirements.txt
+7) backend folder mein .env.example ki copy banao aur uska naam .env rakho. .env open karke OPENAI_API_KEY= ke baad apni actual secret key paste karo. Example placeholder ko replace karna hai; quotes ki zaroorat nahi.
+8) Backend start karo: python app.py
+9) Browser mein http://127.0.0.1:5000/api/health kholo. Agar {"status":"ok",...} aaye, backend chal raha hai. Is terminal ko chalta rehne do.
+10) Doosre VS Code terminal mein project root (jahan package.json hai) mein jaakar npm run dev chalao. Vite localhost URL open karo.
+11) AI Study Assistant mein “What is HTML?” bhejo. Real AI reply aana chahiye.
+
+TROUBLESHOOTING
+- “OPENAI_API_KEY missing”: check karo file ka exact naam backend/.env hai (Windows mein .env.txt na ban gaya ho), aur key sahi paste hui ho. Backend restart karo Ctrl+C, then python app.py.
+- “Backend connect nahi ho raha”: python app.py wala terminal check karo; /api/health URL open karo; port 5000 use ho raha ho.
+- API/auth/billing/model error: key valid honi chahiye aur API account mein access/billing set hona chahiye. ChatGPT subscription aur API billing alag hote hain.
+- API key kabhi screenshot, GitHub, React code ya public chat mein share mat karo. Agar key leak ho jaaye to provider dashboard mein revoke karo.
+
+NOTE: AI calls may incur usage charges. This minimal version connects the AI assistant only; it does not yet save chat history to MySQL or implement user authentication.

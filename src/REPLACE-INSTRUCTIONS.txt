@@ -1,0 +1,29 @@
+SMARTTUTORING FRONTEND UPDATE
+
+This update is for the existing React + Vite project. It replaces only:
+  src/main.jsx
+  src/styles.css
+
+How to apply it:
+1. Stop the Vite server with Ctrl+C in the terminal where npm run dev is running.
+2. In VS Code, open the actual project folder that contains package.json.
+3. Make a backup copy of src/main.jsx and src/styles.css if you want to keep the originals.
+4. Copy the updated main.jsx and styles.css from this package into your project's src folder, replacing the existing files.
+5. In the project-root terminal (same folder as package.json), run: npm run dev
+6. Open the Local URL printed by Vite. If needed, press Ctrl+Shift+R in the browser.
+
+Included frontend changes:
+- Aqua (#00D9C0) + Bright Sea Blue (#00AEEF) theme retained and polished
+- Student dashboard greeting and avatar use Nehal
+- Admin dashboard greeting uses Nehal
+- Tutor search supports query, subject, max-fee, rating and sorting filters
+- Booking screen lets the user select a time, date and duration and calculates a demo total
+- Chat lets the user send local demo messages
+- Notifications page now has a working route and notification list
+- Hover/entrance animations and responsive reduced-motion handling
+
+Important:
+- Booking/chat interactions are local demo state, not saved in a server/database yet.
+- Login/signup currently navigate through the demo UI; they are not secure authentication yet.
+- AI Study Assistant currently uses placeholder demo responses, not a real AI API.
+- Flask + MySQL connection is NOT included in this frontend-only update; it is the next phase.
