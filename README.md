@@ -125,3 +125,13 @@ GitHub: https://github.com/lokeshgurjar12911-svg
 ---
 
 *SmartTutoring – Making Affordable Education Accessible.*
+## 📸 Project Screenshots
+
+### Home Page
+![Home Page](screenshots/Screenshot%202026-12-21%20225243.png)
+
+### Student Dashboard
+![Student Dashboard](screenshots/Screenshot%202026-12-21%20225556.png)
+
+### Find Tutors
+![Find Tutors](screenshots/Screenshot%202026-12-21%20225528.png)
