@@ -1,31 +1,127 @@
-# SmartTutoring
+# SmartTutoring 🎓
 
-A modern tutoring marketplace built with React + Vite. Current milestone includes the responsive sea-blue/aqua UI and functional client-side navigation for the main product flows.
+### Smart Tutoring Services for Affordable Education
 
-## Run
+SmartTutoring is a web-based tutoring platform designed to connect students with affordable and skilled tutors. The application provides separate login experiences and dashboards for students, tutors, and administrators.
+
+## 🚀 Key Features
+
+- **Student Dashboard:** Student login and personalized dashboard.
+- **Tutor Dashboard:** Separate tutor login and role-based access.
+- **Admin Dashboard:** Manage and view user and tutor information.
+- **Role-Based Login:** Different access permissions for students, tutors, and administrators.
+- **Database Integration:** MongoDB database integration for application data.
+- **Responsive Interface:** User-friendly frontend interface.
+- **Backend Integration:** Flask backend connected with the React frontend.
+
+## 🛠️ Technologies Used
+
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+### Backend
+- Python
+- Flask
+- REST API
+
+### Database
+- MongoDB
+
+### Development Tools
+- Visual Studio Code
+- Git
+- GitHub
+- npm
+
+## 📁 Project Structure
+
+```text
+SmartTutoring/
+│
+├── backend/
+│   ├── app.py
+│   └── requirements.txt
+│
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── pages/
+│   ├── main.jsx
+│   └── styles.css
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/lokeshgurjar12911-svg/SmartTutoring.git
+```
+
+### 2. Open Project Directory
+
+```bash
+cd SmartTutoring
+```
+
+### 3. Install Frontend Dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start Frontend
+
+```bash
 npm run dev
 ```
 
-Open the local URL shown by Vite (usually http://localhost:5173).
+### 5. Configure Backend
 
-## Demo routes
+Open the backend directory:
 
-- `/` — Landing page
-- `/login` — Student/Tutor/Admin login
-- `/signup` — Student signup
-- `/tutor-signup` — Tutor signup
-- `/dashboard` — Student dashboard
-- `/tutors` — Smart tutor discovery/search
-- `/tutors/1` — Tutor profile
-- `/bookings` — Booking flow
-- `/messages` — Messaging UI
-- `/progress` — Learning analytics
-- `/ai` — AI Study Assistant UI
-- `/admin` — Admin dashboard
+```bash
+cd backend
+```
 
-## Next implementation milestone
+Create and activate a Python virtual environment, then install dependencies:
 
-Connect Flask REST APIs + MySQL, then implement real authentication, tutor matching, availability, bookings, payments, reviews, notifications, chat persistence and admin CRUD.
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Configure your MongoDB connection and other required environment variables locally. Never upload database credentials or `.env` files to GitHub.
+
+Start the Flask backend:
+
+```bash
+python app.py
+```
+
+## 🎯 Project Objective
+
+The main objective of SmartTutoring is to make quality education more accessible by providing a platform where students can connect with tutors based on their learning requirements.
+
+## 👨‍💻 Developer
+
+**Lokesh Gurjar**
+
+BCA Student | Application Development Enthusiast
+
+GitHub: https://github.com/lokeshgurjar12911-svg
+
+---
+
+*SmartTutoring – Making Affordable Education Accessible.*
